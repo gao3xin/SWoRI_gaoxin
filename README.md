@@ -18,7 +18,9 @@ To run this model, make sure you have all of the packages listed below installed
 
 ## Model Usage
 We provide the code for both our SWoRI model that processes the radiological reports with language models and six competing models that process the brain imaging with image-based models.
+
 The referenced models can be found in our full paper.  
+
 The use of LLMs is referenced from the LLaMA Factory: `git@github.com:hiyouga/LLaMA-Factory.git`.
 
 ### Data preprocess
@@ -41,6 +43,7 @@ The report-based model is in `model/txt1`, the related data preprocessing is in 
 
 ### Pretrained weights
 You can download the pretrained weights in `GitHub Release`. 
+
 
 
 
